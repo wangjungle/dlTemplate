@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Data & model artifacts
+data/
+models/
+
+# Runtime outputs
+report/
+log/
+
+# Environment (contains credentials)
+.env
+
+# OS
+.DS_Store
+Thumbs.db
